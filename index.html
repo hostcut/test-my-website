@@ -17,462 +17,158 @@
       --soft: #6b6760;
       --orange: #f15a22;
       --orange-soft: #fff4ef;
-      --card-bg: #ffffff;
-      --card-border: #e5e0d6;
-      --row-bg: #faf8f4;
-      --launch-bg: #faf8f4;
-      --terminal-bg: #14120e;
-      --terminal-text: #c9c3b8;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-serif: 'Instrument Serif', Georgia, serif;
     }
 
-    [data-theme="dark"] {
-      --paper: #12100e;
-      --card-bg: #1c1916;
-      --card-border: #2e2a25;
-      --ink: #f4f0e8;
-      --muted: #b8b2a6;
-      --soft: #9c968c;
-      --orange-soft: #2a1a12;
-      --row-bg: #231f1b;
-      --launch-bg: #231f1b;
-      --terminal-bg: #0a0908;
-      --terminal-text: #c9c3b8;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       font-family: var(--font-sans);
       background: var(--paper);
       color: var(--ink);
+      -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
-      transition: background 0.3s ease, color 0.3s ease;
     }
 
-    /* ========== HERO (Block 1) ========== */
-    /* ========== HERO (unique classes for full control) ========== */
-    /* Mobile-first: large, readable, strong hierarchy */
-    .hero {
+    /* ========== BLOCK 1 – HERO ========== */
+    .hc1-hero {
       position: relative;
-      min-height: 100vh;
+      min-height: 100svh;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      align-items: center;
-      padding: 64px 20px 36px;
+      padding: 56px 20px 44px;
       background: var(--paper);
-      overflow: hidden;
-      text-align: center;
     }
 
-    .hero-main {
-      position: relative;
-      z-index: 1;
+    .hc1-inner {
       width: 100%;
       max-width: 1120px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 36px;
+      gap: 40px;
     }
 
-    .hero-copy {
-      position: relative;
-      z-index: 1;
+    .hc1-copy {
       width: 100%;
-      max-width: 100%;
-      margin: 0;
+      max-width: 540px;
+      text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
-      text-align: center;
     }
 
-    .hero-kicker {
-      font-family: var(--font-sans);
+    .hc1-kicker {
       font-size: 12px;
       font-weight: 500;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--soft);
-      margin: 0 0 18px;
-      opacity: 0.85;
+      margin-bottom: 18px;
     }
 
-    .hero-kicker-value {
-      color: var(--muted);
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .hero-title {
+    .hc1-title {
       font-family: var(--font-serif);
-      font-size: 52px;
+      font-size: 48px;
       font-weight: 400;
-      line-height: 1.05;
-      letter-spacing: -0.035em;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
       color: var(--ink);
-      margin: 0 0 18px;
+      margin-bottom: 18px;
     }
 
-    .hero-title-accent {
+    .hc1-title em {
       font-style: italic;
       color: var(--orange);
     }
 
-    .hero-body {
-      font-family: var(--font-sans);
-      font-size: 16px;
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: -0.01em;
+    .hc1-body {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.35;
       color: var(--muted);
-      margin: 0;
-      max-width: 320px;
+      max-width: 360px;
+      margin-bottom: 32px;
     }
 
-    .hero-actions {
+    .hc1-actions {
       display: flex;
       flex-direction: column;
-      align-items: stretch;
-      gap: 10px;
+      gap: 12px;
       width: 100%;
       max-width: 280px;
-      margin: 28px 0 0;
     }
 
-    .hero-btn {
+    .hc1-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      height: 52px;
-      padding: 0 24px;
-      border-radius: 10px;
-      font-family: var(--font-sans);
+      height: 54px;
+      padding: 0 26px;
+      border-radius: 12px;
       font-size: 16px;
       font-weight: 500;
       text-decoration: none;
       transition: all 0.18s ease;
-      cursor: pointer;
       border: none;
-      width: 100%;
+      cursor: pointer;
     }
 
-    .hero-btn-primary {
+    .hc1-btn-primary {
       background: var(--orange);
-      color: #ffffff;
+      color: #fff;
     }
 
-    .hero-btn-primary:hover {
+    .hc1-btn-primary:hover {
       background: #d94e1a;
       transform: translateY(-1px);
     }
 
-    .hero-btn-secondary {
+    .hc1-btn-secondary {
       background: transparent;
       color: var(--ink);
       border: 1.5px solid #d4cfc5;
     }
 
-    [data-theme="dark"] .hero-btn-secondary {
-      border-color: #3a3530;
-    }
-
-    .hero-btn-secondary:hover {
+    .hc1-btn-secondary:hover {
       background: #ebe6dc;
       border-color: #c5bfb3;
     }
 
-    [data-theme="dark"] .hero-btn-secondary:hover {
-      background: #2a2622;
-      border-color: #4a4540;
-    }
-
-    .hero-figure {
-      flex: 0 0 auto;
+    .hc1-visual {
       width: 100%;
-      max-width: 340px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 0;
+      max-width: 320px;
     }
 
-    .hero-figure-svg {
+    .hc1-visual svg {
       width: 100%;
       height: auto;
-      max-width: 320px;
-      filter: drop-shadow(0 16px 32px rgba(20, 18, 14, 0.08));
+      filter: drop-shadow(0 18px 36px rgba(20,18,14,0.08));
     }
 
-    /* Tablet */
-    @media (min-width: 601px) {
-      .hero {
-        padding: 80px 32px 48px;
-      }
-
-      .hero-main {
-        gap: 48px;
-        max-width: 680px;
-      }
-
-      .hero-kicker {
-        font-size: 12px;
-        margin-bottom: 16px;
-      }
-
-      .hero-title {
-        font-size: 58px;
-        line-height: 1.04;
-        margin-bottom: 18px;
-      }
-
-      .hero-body {
-        font-size: 17px;
-        line-height: 1.6;
-        max-width: 400px;
-      }
-
-      .hero-actions {
-        flex-direction: row;
-        max-width: none;
-        width: auto;
-        margin-top: 28px;
-        gap: 12px;
-      }
-
-      .hero-btn {
-        width: auto;
-        height: 50px;
-        font-size: 15px;
-      }
-
-      .hero-figure {
-        max-width: 360px;
-      }
-
-      .hero-figure-svg {
-        max-width: 340px;
-      }
+    @media (min-width: 640px) {
+      .hc1-hero { padding: 72px 32px 52px; }
+      .hc1-title { font-size: 56px; }
+      .hc1-body { font-size: 24px; max-width: 400px; }
+      .hc1-actions { flex-direction: row; max-width: none; width: auto; }
+      .hc1-btn { width: auto; height: 52px; }
+      .hc1-visual { max-width: 360px; }
     }
 
-    /* Desktop */
-    @media (min-width: 901px) {
-      .hero {
-        padding: 100px 40px 56px;
-        text-align: left;
-      }
-
-      .hero-main {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 72px;
-        max-width: 1120px;
-        text-align: left;
-      }
-
-      .hero-copy {
-        align-items: flex-start;
-        text-align: left;
-        max-width: 520px;
-        flex: 1 1 auto;
-      }
-
-      .hero-kicker {
-        font-size: 12px;
-        margin-bottom: 18px;
-        text-align: left;
-      }
-
-      .hero-title {
-        font-size: 68px;
-        line-height: 1.04;
-        margin-bottom: 20px;
-      }
-
-      .hero-body {
-        font-size: 18px;
-        line-height: 1.6;
-        max-width: 420px;
-      }
-
-      .hero-actions {
-        flex-direction: row;
-        margin-top: 32px;
-        max-width: none;
-      }
-
-      .hero-btn {
-        height: 50px;
-        font-size: 15px;
-      }
-
-      .hero-figure {
-        max-width: 440px;
-        flex: 0 0 440px;
-      }
-
-      .hero-figure-svg {
-        max-width: 420px;
-        filter: drop-shadow(0 20px 40px rgba(20, 18, 14, 0.09));
-      }
+    @media (min-width: 960px) {
+      .hc1-hero { padding: 96px 40px 64px; }
+      .hc1-inner { flex-direction: row; align-items: center; justify-content: space-between; gap: 64px; }
+      .hc1-copy { align-items: flex-start; text-align: left; max-width: 520px; flex: 1; }
+      .hc1-title { font-size: 64px; }
+      .hc1-body { font-size: 26px; max-width: 440px; }
+      .hc1-visual { max-width: 420px; flex-shrink: 0; }
     }
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      height: 48px;
-      padding: 0 22px;
-      border-radius: 8px;
-      font-family: var(--font-sans);
-      font-size: 15px;
-      font-weight: 500;
-      text-decoration: none;
-      transition: all 0.18s ease;
-      cursor: pointer;
-      border: none;
-    }
-
-    .btn-primary {
-      background: var(--orange);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: #d94e1a;
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--ink);
-      border: 1.5px solid #d4cfc5;
-    }
-
-    [data-theme="dark"] .btn-secondary {
-      border-color: #3a3530;
-    }
-
-    .btn-secondary:hover {
-      background: #ebe6dc;
-      border-color: #c5bfb3;
-    }
-
-    [data-theme="dark"] .btn-secondary:hover {
-      background: #2a2622;
-      border-color: #4a4540;
-    }
-
-    /* Marquee */
-    .marquee-section {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      margin-top: 64px;
-      padding: 0 0 36px;
-      overflow: hidden;
-      background: var(--paper);
-    }
-
-    .marquee-title {
-      font-family: var(--font-sans);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--soft);
-      text-align: center;
-      margin: 0 0 20px;
-      opacity: 0.7;
-    }
-
-    
-
-    .marquee-section::before,
-    .marquee-section::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 140px;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .marquee-section::before {
-      left: 0;
-      background: linear-gradient(to right, var(--paper) 0%, transparent 100%);
-    }
-
-    .marquee-section::after {
-      right: 0;
-      background: linear-gradient(to left, var(--paper) 0%, transparent 100%);
-    }
-
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: marquee 60s linear infinite;
-    }
-
-    .marquee-track:hover {
-      animation-play-state: paused;
-    }
-
-    @keyframes marquee {
-      0%   { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-
-    .marquee-content {
-      display: flex;
-      align-items: center;
-      gap: 72px;
-      padding-right: 72px;
-    }
-
-    .logo-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      white-space: nowrap;
-      color: var(--ink);
-      opacity: 0.8;
-      transition: opacity 0.2s;
-      font-family: var(--font-sans);
-      font-size: 15px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      cursor: default;
-      user-select: none;
-    }
-
-    .logo-item:hover {
-      opacity: 1;
-    }
-
-    .logo-item img {
-      width: 26px;
-      height: 26px;
-      border-radius: 5px;
-      object-fit: contain;
-      flex-shrink: 0;
-      background: #fff;
-      pointer-events: none;
-    }
-
-    /* ========== AUDIENCE SLIDESHOW (Block 2 – updated) ========== */
+    /* ========== BLOCK 2 – SLIDESHOW ========== */
     .slideshow-section {
       background: #0f0e0c;
       color: #f4f0e8;
@@ -510,10 +206,7 @@
       transition: opacity 0.55s ease, visibility 0.55s ease;
     }
 
-    .slide.active {
-      opacity: 1;
-      visibility: visible;
-    }
+    .slide.active { opacity: 1; visibility: visible; }
 
     .slide-visual {
       flex: 0 0 380px;
@@ -591,7 +284,7 @@
 
     .slide-content h2 {
       font-family: var(--font-serif);
-      font-size: 42px;
+      font-size: 38px;
       font-weight: 400;
       line-height: 1.15;
       letter-spacing: -0.02em;
@@ -600,7 +293,7 @@
     }
 
     .slide-content p {
-      font-size: 17px;
+      font-size: 18px;
       line-height: 1.55;
       color: #b8b2a6;
       margin-bottom: 36px;
@@ -610,11 +303,11 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      height: 48px;
+      height: 50px;
       padding: 0 28px;
       background: #f4f0e8;
       color: #14120e;
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 500;
       border-radius: 999px;
       text-decoration: none;
@@ -641,11 +334,7 @@
       z-index: 10;
     }
 
-    .dots {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-    }
+    .dots { display: flex; gap: 8px; align-items: center; }
 
     .dot {
       width: 8px;
@@ -662,10 +351,7 @@
       background: var(--orange);
     }
 
-    .arrows {
-      display: flex;
-      gap: 10px;
-    }
+    .arrows { display: flex; gap: 10px; }
 
     .arrow {
       width: 42px;
@@ -686,507 +372,315 @@
       border-color: rgba(241,90,34,0.4);
     }
 
-    .arrow svg {
-      width: 18px;
-      height: 18px;
+    .arrow svg { width: 18px; height: 18px; }
+
+    @media (max-width: 600px) {
+      .slideshow-section { padding: 48px 12px; min-height: auto; }
+      .slideshow { border-radius: 20px; }
+      .slides-wrapper { height: auto; min-height: 0; }
+      .slide {
+        flex-direction: column;
+        padding: 28px 20px 96px;
+        gap: 24px;
+        position: absolute;
+        inset: auto;
+        top: 0; left: 0; right: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .slide.active {
+        position: relative;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+      .slide-visual { flex: none; width: 100%; height: auto; min-height: 0; padding: 24px 20px; }
+      .visual-title { font-size: 22px; margin-bottom: 14px; }
+      .visual-points { gap: 10px; }
+      .visual-points li { font-size: 14px; }
+      .slide-content { padding-left: 0; max-width: 100%; text-align: center; }
+      .slide-content h2 { font-size: 28px; margin-bottom: 14px; }
+      .slide-content p { font-size: 16px; margin-bottom: 24px; }
+      .nav { bottom: 16px; padding: 0 16px; }
     }
 
-    /* ========== FEATURES GRID (Block 3) ========== */
-    .features-section {
+    @media (min-width: 601px) and (max-width: 900px) {
+      .slides-wrapper { height: auto; min-height: 0; }
+      .slide {
+        flex-direction: column;
+        padding: 40px 28px 100px;
+        gap: 36px;
+        position: absolute;
+        inset: auto;
+        top: 0; left: 0; right: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .slide.active {
+        position: relative;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+      .slide-visual { flex: none; width: 100%; height: auto; min-height: 0; }
+      .slide-content { padding-left: 0; max-width: 100%; text-align: center; }
+      .slide-content h2 { font-size: 34px; }
+      .nav { bottom: 24px; padding: 0 24px; }
+    }
+
+    /* ========== BLOCK 3 ========== */
+    .hc3-section {
       background: var(--paper);
-      color: var(--ink);
-      max-width: 1200px;
+      padding: 80px 20px 90px;
+    }
+
+    .hc3-inner {
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 88px 24px 96px;
     }
 
-    .features-section .section-title {
+    .hc3-title {
       font-family: var(--font-serif);
-      font-size: clamp(38px, 5.5vw, 52px);
+      font-size: 36px;
       font-weight: 400;
-      letter-spacing: -0.02em;
       line-height: 1.15;
-      max-width: 780px;
-      margin-bottom: 48px;
+      letter-spacing: -0.025em;
       color: var(--ink);
+      text-align: center;
+      margin-bottom: 40px;
     }
 
-    .features-section .section-title em {
-      font-style: italic;
-      color: var(--orange);
+    .hc3-video-wrap {
+      margin-bottom: 52px;
     }
 
-    .features-container {
+    .hc3-video {
+      position: relative;
       width: 100%;
-      max-width: 1180px;
-      display: grid;
-      grid-template-columns: 1fr;
-      grid-template-rows: auto;
-      gap: 16px;
-    }
-
-    @media (min-width: 901px) {
-      .features-container {
-        grid-template-columns: 1fr 1fr 1fr;
-        grid-template-rows: auto auto;
-        gap: 20px;
-      }
-    }
-
-    .card {
-      background: var(--card-bg);
+      aspect-ratio: 16 / 9;
+      background: #1a1714;
       border-radius: 16px;
-      border: 1px solid var(--card-border);
       overflow: hidden;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      box-shadow: 0 20px 48px rgba(20,18,14,0.1);
     }
 
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
-      border-color: color-mix(in srgb, var(--orange) 25%, var(--card-border));
+    .hc3-video video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    [data-theme="dark"] .card:hover {
-      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    .hc3-explore {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 44px;
     }
 
-    .status-card {
-      grid-column: 1 / -1;
-      padding: 24px 20px 20px;
+    .hc3-item {
+      width: 100%;
+      max-width: 340px;
+      text-align: left;
     }
 
-    @media (min-width: 901px) {
-      .status-card {
-        grid-column: 1 / 3;
-        padding: 28px 28px 24px;
-      }
-    }
-
-    .status-header {
+    .hc3-icon {
+      width: 44px;
+      height: 44px;
       display: flex;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .logo-box {
-      width: 48px;
-      height: 48px;
-      background: var(--orange);
+      justify-content: center;
+      margin-bottom: 18px;
+      color: var(--orange);
+      background: #fff4ef;
       border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-weight: 700;
-      font-size: 18px;
     }
 
-    .status-list {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .status-row {
-      display: grid;
-      grid-template-columns: 70px 1fr 90px;
-      align-items: center;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 13px;
-      transition: background 0.2s ease;
-    }
-
-    @media (min-width: 601px) {
-      .status-row {
-        grid-template-columns: 90px 1fr 110px;
-        padding: 14px 18px;
-        font-size: 14px;
-      }
-    }
-
-    .status-row:nth-child(1) {
-      background: var(--orange-soft);
-    }
-
-    .status-row:nth-child(2),
-    .status-row:nth-child(3),
-    .status-row:nth-child(4) {
-      background: var(--row-bg);
-    }
-
-    .version {
-      font-weight: 600;
-      color: var(--orange);
-    }
-
-    .updated {
-      color: var(--soft);
-    }
-
-    .status {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 6px;
-      font-weight: 500;
-    }
-
-    .status.building {
-      color: var(--orange);
-    }
-
-    .status.deployed {
-      color: #2a9d5c;
-    }
-
-    .status .spinner {
-      width: 14px;
-      height: 14px;
-      border: 2px solid var(--orange);
-      border-top-color: transparent;
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
-    }
-
-    .status .check {
-      width: 16px;
-      height: 16px;
-      background: #2a9d5c;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-size: 10px;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .workflow-note {
-      margin-top: 28px;
-      padding-top: 22px;
-      border-top: 1px solid var(--card-border);
-    }
-
-    .workflow-note h3 {
-      font-size: 16px;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-
-    .workflow-note p {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .orange-panel {
-      grid-column: 1 / -1;
-      background: var(--orange);
-      border-radius: 16px;
-      padding: 28px 22px;
-      color: white;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    @media (min-width: 901px) {
-      .orange-panel {
-        grid-column: 3 / 4;
-        padding: 36px 28px;
-      }
-    }
-
-    .orange-panel:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 32px rgba(241, 90, 34, 0.35);
-    }
-
-    .orange-panel .icon {
-      width: 40px;
-      height: 40px;
-      background: rgba(255,255,255,0.18);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
-    }
-
-    .orange-panel .icon svg {
-      width: 22px;
-      height: 22px;
-      stroke: white;
-      fill: none;
-      stroke-width: 1.8;
-    }
-
-    .orange-panel h2 {
+    .hc3-item-title {
       font-family: var(--font-serif);
-      font-size: 28px;
+      font-size: 24px;
       font-weight: 400;
-      line-height: 1.2;
-      margin-bottom: 14px;
+      color: var(--ink);
+      margin-bottom: 10px;
       letter-spacing: -0.02em;
+      line-height: 1.25;
     }
 
-    .orange-panel h2 em {
-      font-style: italic;
+    .hc3-item-text {
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin-bottom: 16px;
     }
 
-    .orange-panel p {
-      font-size: 15px;
-      line-height: 1.55;
-      opacity: 0.95;
-    }
-
-    .learn-more {
-      display: inline-block;
-      margin-top: 18px;
-      font-size: 13.5px;
+    .hc3-link {
+      font-size: 16px;
       font-weight: 500;
-      color: var(--soft);
-      text-decoration: none;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.2px;
       transition: color 0.2s ease;
     }
 
-    .learn-more:hover {
-      color: var(--orange);
+    .hc3-link:hover { color: var(--orange); }
+
+    @media (min-width: 700px) {
+      .hc3-section { padding: 100px 32px 110px; }
+      .hc3-title { font-size: 44px; margin-bottom: 48px; }
+      .hc3-video-wrap { margin-bottom: 60px; }
+      .hc3-explore { flex-direction: row; justify-content: center; gap: 72px; }
+      .hc3-item { max-width: 310px; }
+      .hc3-item-title { font-size: 26px; }
     }
 
-    .learn-more-light {
-      color: rgba(255, 255, 255, 0.7);
+    @media (min-width: 960px) {
+      .hc3-section { padding: 120px 40px 130px; }
+      .hc3-title { font-size: 52px; }
+      .hc3-video { border-radius: 20px; }
+      .hc3-explore { gap: 100px; }
+      .hc3-item { max-width: 340px; }
+      .hc3-item-title { font-size: 28px; }
+      .hc3-item-text { font-size: 18px; }
     }
 
-    .learn-more-light:hover {
-      color: #ffffff;
-    }
-
-    .secure-card {
-      grid-column: 1 / -1;
-      padding: 28px 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      min-height: 0;
-    }
-
-    @media (min-width: 901px) {
-      .secure-card {
-        grid-column: 1 / 2;
-        padding: 36px 28px;
-        min-height: 340px;
-      }
-    }
-
-    .secure-card .icon {
-      width: 42px;
-      height: 42px;
+    /* ========== BLOCK 5 – EASY PORTING ========== */
+    .hc5-section {
+      position: relative;
       background: var(--paper);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
+      padding: 100px 20px 110px;
+      overflow: hidden;
     }
 
-    .secure-card .icon svg {
-      width: 22px;
-      height: 22px;
-      stroke: var(--orange);
-      fill: none;
-      stroke-width: 1.8;
+    .hc5-bg {
+      position: absolute;
+      inset: -20% 0;
+      background: 
+        radial-gradient(circle at 20% 30%, rgba(241,90,34,0.09) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(241,90,34,0.06) 0%, transparent 45%);
+      will-change: transform;
+      pointer-events: none;
+      z-index: 0;
     }
 
-    .secure-card h3 {
-      font-family: var(--font-serif);
-      font-size: 24px;
-      font-weight: 400;
-      margin-bottom: 12px;
-      color: var(--ink);
-    }
-
-    .secure-card p {
-      font-size: 15px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .combined-card {
-      grid-column: 1 / -1;
-      padding: 28px 22px;
+    .hc5-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1120px;
+      margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 48px;
     }
 
-    @media (min-width: 901px) {
-      .combined-card {
-        grid-column: 2 / 4;
-        padding: 32px 28px;
-        gap: 28px;
-      }
-    }
+    .hc5-content { max-width: 560px; }
 
-    .path-section h3 {
-      font-family: var(--font-serif);
-      font-size: 24px;
-      font-weight: 400;
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-    }
-
-    .path-section p {
-      font-size: 15px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .launch-section {
-      background: var(--launch-bg);
-      border-radius: 12px;
-      padding: 22px;
-      border: 1px solid var(--card-border);
-    }
-
-    .launch-header {
-      font-size: 13.5px;
-      font-weight: 500;
-      color: var(--soft);
-      margin-bottom: 16px;
-    }
-
-    .agent-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .agent-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 13.5px;
-      color: var(--ink);
-    }
-
-    .agent-item .dot {
-      width: 8px;
-      height: 8px;
-      background: var(--orange);
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .agent-item .tag {
-      background: var(--card-bg);
-      padding: 3px 10px;
-      border-radius: 6px;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--muted);
-      border: 1px solid var(--card-border);
-    }
-
-    .agent-item .arrow {
-      color: #b0aaa0;
-      font-size: 12px;
-    }
-
-    .agent-item .meta {
-      color: var(--soft);
-      font-size: 12.5px;
-    }
-
-    .loading-line {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    .hc5-eyebrow {
       font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
       color: var(--orange);
       margin-bottom: 18px;
     }
 
-    .loading-line .dots {
+    .hc5-title {
+      font-family: var(--font-serif);
+      font-size: 40px;
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .hc5-title em {
+      font-style: italic;
+      color: var(--orange);
+    }
+
+    .hc5-lead {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.4;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hc5-strong {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.4;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .hc5-card {
+      background: #fff;
+      border: 1px solid #e5e0d6;
+      border-radius: 20px;
+      padding: 12px;
+      box-shadow: 0 20px 50px rgba(20,18,14,0.07);
+    }
+
+    .hc5-card-item {
       display: flex;
-      gap: 3px;
-    }
-
-    .loading-line .dots span {
-      width: 4px;
-      height: 4px;
-      background: var(--orange);
-      border-radius: 50%;
-      animation: bounce 1.2s infinite ease-in-out;
-    }
-
-    .loading-line .dots span:nth-child(2) { animation-delay: 0.15s; }
-    .loading-line .dots span:nth-child(3) { animation-delay: 0.3s; }
-
-    @keyframes bounce {
-      0%, 80%, 100% { transform: translateY(0); }
-      40% { transform: translateY(-4px); }
-    }
-
-    .terminal {
-      background: var(--terminal-bg);
-      border-radius: 10px;
-      padding: 14px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-family: 'SF Mono', 'Fira Code', monospace;
-      font-size: 13px;
-      color: var(--terminal-text);
-    }
-
-    .terminal .prompt {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .terminal .cursor {
-      width: 8px;
-      height: 16px;
-      background: var(--orange);
-      animation: blink 1s step-end infinite;
-    }
-
-    @keyframes blink {
-      50% { opacity: 0; }
-    }
-
-    .terminal .enter {
-      background: var(--orange);
-      color: white;
-      border: none;
-      padding: 6px 14px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 500;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 4px;
+      gap: 18px;
+      padding: 20px 18px;
+      border-radius: 14px;
       transition: background 0.2s ease;
     }
 
-    .terminal .enter:hover {
-      background: #d94e1a;
+    .hc5-card-item:hover { background: #faf8f4; }
+
+    .hc5-card-highlight { background: #fff4ef; }
+    .hc5-card-highlight:hover { background: #ffefe8; }
+
+    .hc5-num {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      color: var(--orange);
+      line-height: 1;
+      min-width: 36px;
     }
 
-    /* ========== THE CUT (moved between 3 and 4) ========== */
+    .hc5-card-item strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .hc5-card-item p {
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    @media (min-width: 700px) {
+      .hc5-section { padding: 120px 32px 130px; }
+      .hc5-title { font-size: 50px; }
+      .hc5-lead, .hc5-strong { font-size: 24px; }
+    }
+
+    @media (min-width: 960px) {
+      .hc5-section { padding: 140px 40px 150px; }
+      .hc5-inner { flex-direction: row; align-items: center; gap: 80px; }
+      .hc5-content { flex: 1.1; }
+      .hc5-card { flex: 0.9; max-width: 400px; }
+      .hc5-title { font-size: 56px; }
+      .hc5-lead, .hc5-strong { font-size: 26px; }
+    }
+
+    /* ========== BLOCK 4 – THE CUT ========== */
     .bleed {
       position: relative;
       display: grid;
@@ -1226,7 +720,7 @@
       position: relative;
       z-index: 1;
       max-width: 48rem;
-      padding: 6rem 1.5rem;
+      padding: 5rem 1.5rem;
     }
 
     .bleed-side .eyebrow,
@@ -1236,7 +730,7 @@
     }
 
     .eyebrow {
-      font-size: 0.75rem;
+      font-size: 0.8rem;
       font-weight: 600;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -1246,1369 +740,379 @@
     .display-lg {
       font-family: var(--font-serif);
       font-weight: 400;
-      font-size: clamp(2.15rem, 4.4vw, 3.75rem);
-      line-height: 0.98;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      line-height: 1.05;
       letter-spacing: -0.03em;
     }
 
     .italic { font-style: italic; }
-    .text-orange { color: var(--orange); }
 
-    /* ========== WEBSITE UPDATES (Block 4 – replaced) ========== */
-    .updates-bento-section {
+    @media (min-width: 768px) {
+      .bleed { min-height: 78vh; }
+      .bleed-copy { padding: 6rem 2rem; }
+    }
+
+    /* ========== BLOCK 6 – UPDATES ========== */
+    .hc6-section {
       background: var(--paper);
-      color: var(--ink);
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 88px 24px 96px;
-    }
-
-    .section-title {
-      font-family: var(--font-serif);
-      font-size: clamp(38px, 5.5vw, 52px);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      max-width: 780px;
-      margin-bottom: 48px;
-      color: var(--ink);
-    }
-
-    .section-title em {
-      font-style: italic;
-      color: var(--orange);
-    }
-
-    .bento {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .row {
-      display: grid;
-      gap: 20px;
-    }
-
-    .row-1,
-    .row-2 {
-      grid-template-columns: 1fr;
-    }
-
-    @media (min-width: 901px) {
-      .row-1 {
-        grid-template-columns: 1.45fr 1fr;
-      }
-
-      .row-2 {
-        grid-template-columns: 1fr 1.45fr;
-      }
-    }
-
-    .bento-card {
-      background: #ffffff;
-      border-radius: 18px;
-      border: 1px solid #e5e0d6;
-      padding: 36px 32px;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-                  box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-                  border-color 0.3s ease;
-    }
-
-    [data-theme="dark"] .bento-card {
-      background: var(--card-bg);
-      border-color: var(--card-border);
-    }
-
-    .bento-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 48px rgba(20, 18, 14, 0.09);
-      border-color: #d9d2c6;
-    }
-
-    .bento-card h3 {
-      font-family: var(--font-serif);
-      font-size: 26px;
-      font-weight: 400;
-      letter-spacing: -0.01em;
-      margin-bottom: 12px;
-      color: var(--ink);
-    }
-
-    .bento-card p {
-      font-size: 15.5px;
-      color: var(--muted);
-      line-height: 1.55;
-      max-width: 440px;
-    }
-
-    .bento-card h3::after {
-      content: "";
-      display: block;
-      width: 32px;
-      height: 2px;
-      background: var(--orange);
-      margin-top: 14px;
-      border-radius: 1px;
-      transition: width 0.3s ease;
-    }
-
-    .bento-card:hover h3::after {
-      width: 48px;
-    }
-
-    .card-1 {
-      min-height: 320px;
-      justify-content: space-between;
-    }
-
-    .card-1 .meta {
-      margin-top: 40px;
-      display: flex;
-      gap: 24px;
-    }
-
-    .meta-item {
-      font-size: 13px;
-      color: #8a857c;
-    }
-
-    .meta-item strong {
-      display: block;
-      font-size: 20px;
-      font-weight: 600;
-      color: var(--ink);
-      margin-bottom: 2px;
-    }
-
-    .card-2 {
-      min-height: 320px;
-      background: #fff8f5;
-      border-color: #f5e6de;
-    }
-
-    [data-theme="dark"] .card-2 {
-      background: var(--orange-soft);
-      border-color: #3a2a20;
-    }
-
-    .card-2:hover {
-      border-color: #efd5c8;
-    }
-
-    .card-2 .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: auto;
-      padding-top: 32px;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--orange);
-    }
-
-    .card-2 .tag::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      background: var(--orange);
-      border-radius: 50%;
-    }
-
-    .card-3 {
-      min-height: 300px;
-    }
-
-    .card-3 .version {
-      margin-top: auto;
-      padding-top: 36px;
-      font-family: var(--font-serif);
-      font-size: 48px;
-      font-weight: 400;
-      color: var(--orange);
-      letter-spacing: -0.03em;
-      transition: transform 0.3s ease;
-    }
-
-    .card-3:hover .version {
-      transform: scale(1.04);
-    }
-
-    .card-4 {
-      min-height: 300px;
-      background: #14120e;
-      border-color: #14120e;
-      color: #f4f0e8;
-    }
-
-    .card-4:hover {
-      border-color: #2a2622;
-      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.25);
-    }
-
-    .card-4 h3 {
-      color: #f4f0e8;
-    }
-
-    .card-4 h3::after {
-      background: var(--orange);
-    }
-
-    .card-4 p {
-      color: #b8b2a6;
-    }
-
-    .card-4 .locations {
-      margin-top: auto;
-      padding-top: 32px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .location {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 5px 12px;
-      background: rgba(244, 240, 232, 0.1);
-      border-radius: 6px;
-      color: #f4f0e8;
-      transition: background 0.2s ease;
-    }
-
-    .card-4:hover .location {
-      background: rgba(244, 240, 232, 0.16);
-    }
-
-    .bottom-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    @media (min-width: 901px) {
-      .bottom-row {
-        grid-template-columns: 1fr 1fr 1fr;
-        gap: 20px;
-      }
-    }
-
-    .card-5,
-    .card-6,
-    .card-7 {
-      min-height: 300px;
-    }
-
-    .card-5 .list,
-    .card-6 .list,
-    .card-7 .list {
-      margin-top: auto;
-      padding-top: 28px;
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .card-5 .list li,
-    .card-6 .list li,
-    .card-7 .list li {
-      font-size: 14px;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      transition: transform 0.2s ease;
-    }
-
-    .card-5:hover .list li,
-    .card-6:hover .list li,
-    .card-7:hover .list li {
-      transform: translateX(3px);
-    }
-
-    .card-5 .list li::before,
-    .card-6 .list li::before,
-    .card-7 .list li::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      background: var(--orange);
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    .card-6 {
-      background: #fffaf7;
-      border-color: #f0e6df;
-    }
-
-    [data-theme="dark"] .card-6 {
-      background: var(--orange-soft);
-      border-color: #3a2a20;
-    }
-
-    .card-6:hover {
-      border-color: #e8d5c8;
-    }
-
-    .card-7 {
-      background: #faf8f4;
-    }
-
-    [data-theme="dark"] .card-7 {
-      background: var(--row-bg);
-    }
-
-    /* ========== SEARCH PRESENCE (Block 5) ========== */
-    .google-section {
-      background: var(--paper);
-      padding: 100px 24px 108px;
-    }
-
-    .google-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 40px;
-      align-items: start;
-    }
-
-    @media (min-width: 901px) {
-      .google-inner {
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 56px;
-        align-items: center;
-      }
-    }
-
-    .google-copy {
-      text-align: left;
-    }
-
-    .google-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--orange);
-      margin-bottom: 16px;
-    }
-
-    .google-title {
-      font-family: var(--font-serif);
-      font-size: clamp(38px, 5.2vw, 52px);
-      font-weight: 400;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      color: var(--ink);
-      margin-bottom: 20px;
-      max-width: 14ch;
-    }
-
-    .statement {
-      font-size: clamp(16px, 1.9vw, 18px);
-      font-weight: 400;
-      line-height: 1.65;
-      color: var(--muted);
-      max-width: 520px;
-      margin: 0 0 28px;
-    }
-
-    .statement .accent {
-      color: var(--ink);
-      font-weight: 500;
-    }
-
-    .google-points {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .google-point {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 22px 24px;
-      text-align: left;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 16px;
-      align-items: start;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-
-    .google-point:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 32px rgba(20, 18, 14, 0.07);
-      border-color: color-mix(in srgb, var(--orange) 20%, var(--card-border));
-    }
-
-    .gp-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--orange-soft);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .gp-icon svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--orange);
-      fill: none;
-      stroke-width: 1.8;
-    }
-
-    .gp-body {
-      min-width: 0;
-    }
-
-    .gp-label {
-      display: block;
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--ink);
-      margin-bottom: 4px;
-      letter-spacing: -0.01em;
-    }
-
-    .gp-text {
-      display: block;
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--muted);
-    }
-
-    .g-blue   { color: #4285F4; }
-    .g-red    { color: #EA4335; }
-    .g-yellow { color: #FBBC05; }
-    .g-green  { color: #34A853; }
-
-    /* ========== REQUEST UPDATES (Block 7) ========== */
-    .request-section {
-      background: var(--ink);
-      width: 100%;
-      margin: 0;
-      padding: 100px 24px 110px;
-      display: flex;
-      justify-content: center;
-      position: relative;
+      padding: 80px 0 0;
       overflow: hidden;
     }
 
-    .request-section::before {
-      content: "";
-      position: absolute;
-      top: -30%;
-      right: -10%;
-      width: 55vw;
-      max-width: 640px;
-      height: 55vw;
-      max-height: 640px;
-      background: radial-gradient(circle, rgba(241,90,34,0.22) 0%, transparent 68%);
-      pointer-events: none;
-    }
-
-    .request-section::after {
-      content: "";
-      position: absolute;
-      bottom: -25%;
-      left: -8%;
-      width: 45vw;
-      max-width: 480px;
-      height: 45vw;
-      max-height: 480px;
-      background: radial-gradient(circle, rgba(241,90,34,0.12) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .request-inner {
-      width: 100%;
-      max-width: 820px;
-      text-align: center;
-      position: relative;
-      z-index: 1;
-    }
-
-    .request-inner .headline {
-      font-family: var(--font-serif);
-      font-weight: 400;
-      font-size: clamp(2.1rem, 4.8vw, 3.1rem);
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      color: #f4f0e8;
-      max-width: 18ch;
+    .hc6-inner {
+      max-width: 1120px;
       margin: 0 auto;
+      padding: 0 20px 52px;
     }
 
-    .request-inner .subtext {
-      margin: 1.4rem auto 0;
-      max-width: 32rem;
-      font-size: 1.08rem;
-      line-height: 1.6;
-      color: #b8b2a6;
-    }
-
-    .request-options {
+    .hc6-columns {
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-      margin-top: 2rem;
+      flex-direction: column;
     }
 
-    .request-option {
-      font-size: 13px;
-      font-weight: 500;
-      padding: 8px 14px;
-      border-radius: 999px;
-      background: rgba(244, 240, 232, 0.08);
-      border: 1px solid rgba(244, 240, 232, 0.12);
-      color: #d4cfc5;
+    .hc6-col-main {
+      padding-bottom: 40px;
     }
 
-    .request-inner .updates-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 2.25rem;
-      min-height: 3.15rem;
-      padding: 0 1.85rem;
-      border-radius: 999px;
-      background: var(--orange);
-      color: #fff;
-      font-size: 0.95rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: filter 150ms ease, transform 150ms ease;
-      border: none;
+    .hc6-title {
+      font-family: var(--font-serif);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 16px;
     }
 
-    .request-inner .updates-btn:hover {
-      filter: brightness(1.08);
-      transform: translateY(-1px);
-    }
-
-    .request-inner .updates-btn:active {
-      transform: scale(0.97);
-    }
-
-    .request-inner .note {
-      margin-top: 1.2rem;
-      font-size: 0.85rem;
+    .hc6-body {
+      font-family: var(--font-serif);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
       color: #9c968c;
     }
 
-    /* ========== PROCESS (Block 8) ========== */
-    .process-section {
-      background: var(--paper);
-      padding: 96px 24px;
-    }
-
-    .process-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .process-header {
-      max-width: 560px;
-      margin-bottom: 56px;
-    }
-
-    .process-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--orange);
-      margin-bottom: 14px;
-    }
-
-    .process-title {
-      font-family: var(--font-serif);
-      font-size: clamp(38px, 5.2vw, 52px);
-      font-weight: 400;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      margin-bottom: 14px;
-    }
-
-    .process-lead {
-      font-size: 16.5px;
-      line-height: 1.6;
-      color: var(--muted);
-      max-width: 480px;
-    }
-
-    .process-steps {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      position: relative;
-    }
-
-    @media (min-width: 601px) {
-      .process-steps {
-        grid-template-columns: 1fr 1fr;
-        gap: 18px;
-      }
-    }
-
-    @media (min-width: 901px) {
-      .process-steps {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
-      }
-    }
-
-    .process-step {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 18px;
-      padding: 28px 24px 26px;
-      position: relative;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-
-    .process-step:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 36px rgba(20, 18, 14, 0.07);
-      border-color: color-mix(in srgb, var(--orange) 22%, var(--card-border));
-    }
-
-    .process-num {
-      font-family: var(--font-serif);
-      font-size: 28px;
-      font-weight: 400;
-      color: var(--orange);
-      letter-spacing: -0.02em;
-      margin-bottom: 16px;
-      line-height: 1;
-    }
-
-    .process-step h3 {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-weight: 400;
-      color: var(--ink);
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-
-    .process-step p {
-      font-size: 14.5px;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-
-    /* ========== FINAL CTA (Block 9) ========== */
-    .final-cta-section {
-      background: var(--paper);
-      padding: 24px 24px 100px;
-    }
-
-    .final-cta {
-      max-width: 1100px;
-      margin: 0 auto;
-      background: linear-gradient(145deg, #1a1714 0%, #14120e 55%, #1c1510 100%);
-      border-radius: 28px;
-      padding: 40px 24px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
+    .hc6-col-side {
+      border-top: 1px solid #e0dbd2;
+      padding-top: 48px;
+      display: flex;
       align-items: center;
-      position: relative;
-      overflow: hidden;
+      justify-content: center;
+      min-height: 320px;
+    }
+
+    .hc6-side-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       text-align: center;
     }
 
-    @media (min-width: 768px) {
-      .final-cta {
-        grid-template-columns: 1.4fr auto;
-        gap: 40px;
-        padding: 64px 56px;
-        text-align: left;
-        border-radius: 28px;
-      }
-
-      .final-cta h2,
-      .final-cta p {
-        margin-left: 0;
-        margin-right: 0;
-      }
-
-      .final-cta-actions {
-        margin: 0;
-        max-width: none;
-      }
+    .hc6-side-icon {
+      color: var(--orange);
+      margin-bottom: 24px;
     }
 
-    .final-cta::before {
+    .hc6-side-icon svg {
+      width: 80px;
+      height: 80px;
+    }
+
+    .hc6-side-text {
+      font-family: var(--font-sans);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .hc6-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--orange);
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .hc6-link:hover { opacity: 0.75; }
+
+    .hc6-marquee {
+      position: relative;
+      width: 100%;
+      padding: 24px 0 32px;
+      overflow: hidden;
+      border-top: 1px solid #e5e0d6;
+    }
+
+    .hc6-marquee::before,
+    .hc6-marquee::after {
       content: "";
       position: absolute;
-      top: -40%;
-      right: -5%;
-      width: 420px;
-      height: 420px;
-      background: radial-gradient(circle, rgba(241,90,34,0.25) 0%, transparent 65%);
+      top: 0;
+      bottom: 0;
+      width: 48px;
+      z-index: 2;
       pointer-events: none;
     }
 
-    .final-cta-copy {
-      position: relative;
-      z-index: 1;
+    .hc6-marquee::before {
+      left: 0;
+      background: linear-gradient(to right, var(--paper), transparent);
     }
 
-    .final-cta-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
+    .hc6-marquee::after {
+      right: 0;
+      background: linear-gradient(to left, var(--paper), transparent);
+    }
+
+    .hc6-track {
+      display: flex;
+      width: max-content;
+      gap: 40px;
+      animation: hc6-scroll 55s linear infinite;
+    }
+
+    .hc6-track:hover { animation-play-state: paused; }
+
+    @keyframes hc6-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .hc6-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink);
+      opacity: 0.75;
+    }
+
+    .hc6-icon {
+      width: 17px;
+      height: 17px;
+      stroke: var(--orange);
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .hc6-section { padding-top: 96px; }
+      .hc6-inner { padding: 0 28px 60px; }
+      .hc6-title, .hc6-body { font-size: 38px; }
+      .hc6-side-text { font-size: 26px; }
+      .hc6-side-icon svg { width: 88px; height: 88px; }
+      .hc6-link { font-size: 18px; }
+    }
+
+    @media (min-width: 900px) {
+      .hc6-section { padding-top: 120px; }
+      .hc6-inner { padding: 0 40px 68px; }
+      .hc6-columns { flex-direction: row; align-items: stretch; }
+      .hc6-col-main { flex: 0 0 66%; max-width: 66%; padding-right: 48px; padding-bottom: 0; }
+      .hc6-col-side {
+        flex: 0 0 34%;
+        max-width: 34%;
+        border-top: none;
+        border-left: 1px solid #e0dbd2;
+        padding-top: 0;
+        padding-left: 48px;
+        min-height: auto;
+      }
+      .hc6-title, .hc6-body { font-size: 42px; }
+      .hc6-side-text { font-size: 24px; }
+      .hc6-side-icon svg { width: 96px; height: 96px; }
+    }
+
+    @media (min-width: 1100px) {
+      .hc6-col-main { padding-right: 60px; }
+      .hc6-col-side { padding-left: 60px; }
+      .hc6-title, .hc6-body { font-size: 46px; }
+      .hc6-side-text { font-size: 26px; }
+    }
+
+    /* ========== BLOCK 7 – FINAL CTA ========== */
+    .hc7-section {
+      background: #14120e;
+      padding: 90px 20px;
+    }
+
+    .hc7-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .hc7-content { max-width: 600px; }
+
+    .hc7-eyebrow {
+      font-size: 13px;
+      font-weight: 500;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--orange);
-      margin-bottom: 14px;
+      margin-bottom: 18px;
     }
 
-    .final-cta h2 {
+    .hc7-title {
       font-family: var(--font-serif);
-      font-size: clamp(28px, 4vw, 40px);
+      font-size: 40px;
       font-weight: 400;
       line-height: 1.15;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
       color: #f4f0e8;
-      margin-bottom: 14px;
-      max-width: 16ch;
+      margin-bottom: 20px;
     }
 
-    .final-cta p {
-      font-size: 16px;
-      line-height: 1.55;
+    .hc7-text {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.4;
       color: #b8b2a6;
-      max-width: 38ch;
     }
 
-    .final-cta-actions {
-      position: relative;
-      z-index: 1;
+    .hc7-actions {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      align-items: stretch;
-      min-width: 200px;
+      gap: 14px;
+      max-width: 300px;
     }
 
-    .final-cta-btn {
+    .hc7-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      height: 48px;
-      padding: 0 22px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: 600;
+      gap: 9px;
+      height: 56px;
+      padding: 0 28px;
+      border-radius: 12px;
+      font-size: 17px;
+      font-weight: 500;
       text-decoration: none;
       transition: all 0.18s ease;
-      white-space: nowrap;
     }
 
-    .final-cta-btn.primary {
+    .hc7-btn-primary {
       background: var(--orange);
       color: #fff;
     }
 
-    .final-cta-btn.primary:hover {
+    .hc7-btn-primary:hover {
       background: #d94e1a;
       transform: translateY(-1px);
     }
 
-    .final-cta-btn.secondary {
+    .hc7-btn-secondary {
       background: transparent;
       color: #f4f0e8;
-      border: 1.5px solid rgba(244, 240, 232, 0.22);
+      border: 1.5px solid rgba(244,240,232,0.28);
     }
 
-    .final-cta-btn.secondary:hover {
-      background: rgba(244, 240, 232, 0.08);
-      border-color: rgba(244, 240, 232, 0.35);
+    .hc7-btn-secondary:hover {
+      background: rgba(244,240,232,0.08);
+      border-color: rgba(244,240,232,0.45);
     }
 
-    /* ========== RESPONSIVE (mobile-first base + progressive enhancement) ========== */
-    /* Base styles already lean mobile; tighten further for small screens */
-    @media (max-width: 600px) {
-      .hero {
-        min-height: auto;
-      }
-
-      .marquee-section {
-        margin-top: 44px;
-        padding: 0 0 24px;
-      }
-
-      .marquee-title {
-        font-size: 10px;
-        letter-spacing: 0.09em;
-        margin-bottom: 14px;
-        padding: 0 16px;
-        opacity: 0.65;
-      }
-
-      .marquee-content {
-        gap: 40px;
-        padding-right: 40px;
-      }
-
-      .marquee-section::before,
-      .marquee-section::after {
-        width: 48px;
-      }
-
-      .logo-item {
-        font-size: 13px;
-      }
-
-      .logo-item img {
-        width: 22px;
-        height: 22px;
-      }
-
-      .slideshow-section {
-        padding: 48px 12px;
-        min-height: auto;
-      }
-
-      .slideshow {
-        border-radius: 20px;
-      }
-
-      .slides-wrapper {
-        height: auto;
-        min-height: 0;
-      }
-
-      /* Inactive slides stay absolute so only the active one sets height */
-      .slide {
-        flex-direction: column;
-        padding: 28px 20px 96px;
-        gap: 24px;
-        position: absolute;
-        inset: auto;
-        top: 0;
-        left: 0;
-        right: 0;
-        width: 100%;
-        height: auto;
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-      }
-
-      .slide.active {
-        position: relative;
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-      }
-
-      .slide-visual {
-        flex: none;
-        width: 100%;
-        height: auto;
-        min-height: 0;
-        padding: 24px 20px;
-      }
-
-      .visual-title {
-        font-size: 22px;
-        margin-bottom: 14px;
-      }
-
-      .visual-points {
-        gap: 10px;
-      }
-
-      .visual-points li {
-        font-size: 14px;
-      }
-
-      .slide-content {
-        padding-left: 0;
-        max-width: 100%;
-        text-align: center;
-      }
-
-      .slide-content h2 {
-        font-size: 26px;
-        margin-bottom: 14px;
-      }
-
-      .slide-content p {
-        font-size: 15px;
-        margin-bottom: 24px;
-      }
-
-      .nav {
-        bottom: 16px;
-        padding: 0 16px;
-      }
-
-      .features-section,
-      .updates-bento-section {
-        padding: 64px 16px 72px;
-      }
-
-      .section-title {
-        font-size: 38px;
-        margin-bottom: 28px;
-        line-height: 1.12;
-      }
-
-      .features-container {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-
-      .status-card,
-      .orange-panel,
-      .secure-card,
-      .combined-card {
-        grid-column: 1 / -1;
-      }
-
-      .status-row {
-        grid-template-columns: 70px 1fr 90px;
-        padding: 12px 14px;
-        font-size: 13px;
-      }
-
-      .orange-panel {
-        padding: 28px 22px;
-      }
-
-      .orange-panel h2 {
-        font-size: 24px;
-      }
-
-      .secure-card,
-      .combined-card {
-        padding: 28px 22px;
-        min-height: 0;
-      }
-
-      .row-1,
-      .row-2,
-      .bottom-row {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-
-      .bento-card {
-        padding: 28px 22px;
-        min-height: 0 !important;
-      }
-
-      .bento-card h3 {
-        font-size: 22px;
-      }
-
-      .card-3 .version {
-        font-size: 40px;
-        padding-top: 24px;
-      }
-
-      .bleed {
-        min-height: 60vh;
-      }
-
-      .bleed-copy {
-        padding: 3.5rem 1.25rem;
-      }
-
-      .display-lg {
-        font-size: 2rem;
-      }
-
-      .google-section {
-        padding: 72px 16px 80px;
-      }
-
-      .google-title {
-        font-size: 38px;
-        margin-bottom: 14px;
-        max-width: none;
-        line-height: 1.12;
-      }
-
-      .statement {
-        font-size: 15.5px;
-        margin-bottom: 0;
-        max-width: none;
-      }
-
-      .google-points {
-        gap: 12px;
-      }
-
-      .google-point {
-        padding: 18px 16px;
-        gap: 14px;
-      }
-
-      .gp-icon {
-        width: 36px;
-        height: 36px;
-      }
-
-      .request-section {
-        padding: 64px 20px 80px;
-      }
-
-      .request-inner .headline {
-        font-size: 1.9rem;
-      }
-
-      .request-inner .subtext {
-        font-size: 0.98rem;
-      }
-
-      .request-options {
-        gap: 8px;
-        margin-top: 1.5rem;
-      }
-
-      .request-option {
-        font-size: 12px;
-        padding: 7px 12px;
-      }
-
-      .process-section {
-        padding: 64px 16px 72px;
-      }
-
-      .process-header {
-        margin-bottom: 36px;
-      }
-
-      .process-title {
-        font-size: 38px;
-        line-height: 1.12;
-      }
-
-      .process-lead {
-        font-size: 15.5px;
-      }
-
-      .process-steps {
-        grid-template-columns: 1fr;
-        gap: 14px;
-      }
-
-      .process-step {
-        padding: 24px 20px;
-      }
-
-      .final-cta-section {
-        padding: 8px 16px 72px;
-      }
-
-      .final-cta {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        padding: 40px 24px;
-        border-radius: 22px;
-        text-align: center;
-      }
-
-      .final-cta h2 {
-        max-width: none;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .final-cta p {
-        max-width: none;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .final-cta-actions {
-        min-width: 0;
-        width: 100%;
-        max-width: 280px;
-        margin: 0 auto;
-      }
+    @media (min-width: 640px) {
+      .hc7-section { padding: 110px 32px; }
+      .hc7-title { font-size: 48px; }
+      .hc7-text { font-size: 24px; }
+      .hc7-actions { flex-direction: row; max-width: none; gap: 16px; }
+      .hc7-btn { height: 54px; font-size: 16.5px; }
     }
 
-    @media (min-width: 601px) and (max-width: 900px) {
-      .marquee-content {
-        gap: 52px;
-        padding-right: 52px;
-      }
-
-      .marquee-section::before,
-      .marquee-section::after {
-        width: 70px;
-      }
-
-      .slides-wrapper {
-        height: auto;
-        min-height: 0;
-      }
-
-      .slide {
-        flex-direction: column;
-        padding: 40px 28px 100px;
-        gap: 36px;
-        position: absolute;
-        inset: auto;
-        top: 0;
-        left: 0;
-        right: 0;
-        width: 100%;
-        height: auto;
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-      }
-
-      .slide.active {
-        position: relative;
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-      }
-
-      .slide-visual {
-        flex: none;
-        width: 100%;
-        height: auto;
-        min-height: 0;
-      }
-
-      .slide-content {
-        padding-left: 0;
-        max-width: 100%;
-        text-align: center;
-      }
-
-      .slide-content h2 {
-        font-size: 34px;
-      }
-
-      .nav {
-        bottom: 24px;
-        padding: 0 24px;
-      }
-
-      .features-container {
-        grid-template-columns: 1fr;
-      }
-
-      .status-card,
-      .orange-panel,
-      .secure-card,
-      .combined-card {
-        grid-column: 1 / -1;
-      }
-
-      .row-1,
-      .row-2 {
-        grid-template-columns: 1fr;
-      }
-
-      .bottom-row {
-        grid-template-columns: 1fr;
-      }
-
-      .bleed {
-        min-height: 70vh;
-      }
-    }
-
-    @media (min-width: 768px) {
-      .bleed {
-        min-height: 78vh;
-      }
-    }
-
-    @media (min-width: 901px) {
-      .features-container {
-        grid-template-columns: 1fr 1fr 1fr;
-      }
+    @media (min-width: 900px) {
+      .hc7-section { padding: 140px 40px; }
+      .hc7-inner { flex-direction: row; align-items: center; justify-content: space-between; gap: 60px; }
+      .hc7-content { flex: 1; }
+      .hc7-title { font-size: 56px; }
+      .hc7-text { font-size: 24px; max-width: 460px; }
+      .hc7-actions { flex-shrink: 0; }
     }
   </style>
 </head>
 <body>
 
   <!-- ========== BLOCK 1: HERO ========== -->
-  <section class="hero">
-    <div class="hero-main">
-      <div class="hero-copy">
-        <p class="hero-kicker">
-          Average customer saves <span class="hero-kicker-value">$29</span> / month
-        </p>
-
-        <h1 class="hero-title">
+  <section class="hc1-hero">
+    <div class="hc1-inner">
+      <div class="hc1-copy">
+        <p class="hc1-kicker">Simple. Permanent. Yours.</p>
+        <h1 class="hc1-title">
           A real website.<br>
-          <span class="hero-title-accent">No monthly fees.</span>
+          <em>Yours forever.</em>
         </h1>
-
-        <p class="hero-body">
-          HostCut builds and hosts a permanent site you own. Same edge network the big brands use — without the subscription.
+        <p class="hc1-body">
+          Host it free on the same edge network big brands use.  
+          Your own custom domain. No monthly fees. Live quickly.
         </p>
-
-        <div class="hero-actions">
-          <a href="#" class="hero-btn hero-btn-primary">
+        <div class="hc1-actions">
+          <a href="#" class="hc1-btn hc1-btn-primary">
             Get started
             <svg width="13" height="13" viewBox="0 0 12 12" fill="none">
               <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
-
-          <a href="#" class="hero-btn hero-btn-secondary">
-            See how it works
-          </a>
+          <a href="#" class="hc1-btn hc1-btn-secondary">See how it works</a>
         </div>
       </div>
-
-      <div class="hero-figure" aria-hidden="true">
-        <svg class="hero-figure-svg" viewBox="0 0 400 390" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Soft ground shadow -->
-          <ellipse cx="200" cy="368" rx="120" ry="12" fill="var(--ink, #14120e)" opacity="0.055"/>
-
-          <!-- Card 5 -->
-          <g opacity="0.26" transform="translate(40, 40)">
-            <rect x="0" y="0" width="292" height="58" rx="12" fill="var(--card-bg, #ffffff)" stroke="var(--card-border, #e5e0d6)" stroke-width="1.2"/>
-            <text x="18" y="34" fill="var(--muted, #5c564e)" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Monthly hosting</text>
-            <text x="272" y="36" text-anchor="end" fill="var(--ink, #14120e)" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">$29</text>
+      <div class="hc1-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="210" cy="378" rx="130" ry="14" fill="#14120e" opacity="0.05"/>
+          <g opacity="0.22" transform="translate(48, 36)">
+            <rect width="300" height="56" rx="12" fill="#fff" stroke="#e5e0d6" stroke-width="1.2"/>
+            <text x="20" y="33" fill="#5c564e" font-family="Inter, system-ui" font-size="13.5" font-weight="500">Monthly hosting</text>
+            <text x="280" y="34" text-anchor="end" fill="#14120e" font-family="Inter, system-ui" font-size="15" font-weight="600">$29</text>
           </g>
-
-          <!-- Card 4 -->
-          <g opacity="0.4" transform="translate(48, 66)">
-            <rect x="0" y="0" width="292" height="58" rx="12" fill="var(--card-bg, #ffffff)" stroke="var(--card-border, #e5e0d6)" stroke-width="1.2"/>
-            <text x="18" y="34" fill="var(--muted, #5c564e)" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Monthly hosting</text>
-            <text x="272" y="36" text-anchor="end" fill="var(--ink, #14120e)" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">$29</text>
+          <g opacity="0.35" transform="translate(56, 64)">
+            <rect width="300" height="56" rx="12" fill="#fff" stroke="#e5e0d6" stroke-width="1.2"/>
+            <text x="20" y="33" fill="#5c564e" font-family="Inter, system-ui" font-size="13.5" font-weight="500">Monthly hosting</text>
+            <text x="280" y="34" text-anchor="end" fill="#14120e" font-family="Inter, system-ui" font-size="15" font-weight="600">$29</text>
           </g>
-
-          <!-- Card 3 -->
-          <g opacity="0.55" transform="translate(56, 92)">
-            <rect x="0" y="0" width="292" height="58" rx="12" fill="var(--card-bg, #ffffff)" stroke="var(--card-border, #e5e0d6)" stroke-width="1.2"/>
-            <text x="18" y="34" fill="var(--muted, #5c564e)" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Monthly hosting</text>
-            <text x="272" y="36" text-anchor="end" fill="var(--ink, #14120e)" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">$29</text>
+          <g opacity="0.5" transform="translate(64, 92)">
+            <rect width="300" height="56" rx="12" fill="#fff" stroke="#e5e0d6" stroke-width="1.2"/>
+            <text x="20" y="33" fill="#5c564e" font-family="Inter, system-ui" font-size="13.5" font-weight="500">Monthly hosting</text>
+            <text x="280" y="34" text-anchor="end" fill="#14120e" font-family="Inter, system-ui" font-size="15" font-weight="600">$29</text>
           </g>
-
-          <!-- Card 2 -->
-          <g opacity="0.75" transform="translate(64, 118)">
-            <rect x="0" y="0" width="292" height="58" rx="12" fill="var(--card-bg, #ffffff)" stroke="var(--card-border, #e5e0d6)" stroke-width="1.2"/>
-            <text x="18" y="34" fill="var(--muted, #5c564e)" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Monthly hosting</text>
-            <text x="272" y="36" text-anchor="end" fill="var(--ink, #14120e)" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">$29</text>
+          <g opacity="0.7" transform="translate(72, 120)">
+            <rect width="300" height="56" rx="12" fill="#fff" stroke="#e5e0d6" stroke-width="1.2"/>
+            <text x="20" y="33" fill="#5c564e" font-family="Inter, system-ui" font-size="13.5" font-weight="500">Monthly hosting</text>
+            <text x="280" y="34" text-anchor="end" fill="#14120e" font-family="Inter, system-ui" font-size="15" font-weight="600">$29</text>
           </g>
-
-          <!-- Card 1 (top) -->
-          <g transform="translate(72, 144)">
-            <rect x="0" y="0" width="292" height="66" rx="12" fill="var(--card-bg, #ffffff)" stroke="var(--orange, #f15a22)" stroke-width="1.75"/>
-            <rect x="0" y="0" width="6" height="66" rx="3" fill="var(--orange, #f15a22)"/>
-            <text x="22" y="28" fill="var(--ink, #14120e)" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="600">Monthly hosting</text>
-            <text x="22" y="48" fill="var(--soft, #6b6760)" font-family="Inter, system-ui, sans-serif" font-size="12">Nov 2026 · due again</text>
-            <text x="270" y="40" text-anchor="end" fill="var(--orange, #f15a22)" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700">$29</text>
+          <g transform="translate(80, 148)">
+            <rect width="300" height="64" rx="12" fill="#fff" stroke="#f15a22" stroke-width="1.8"/>
+            <rect width="6" height="64" rx="3" fill="#f15a22"/>
+            <text x="24" y="28" fill="#14120e" font-family="Inter, system-ui" font-size="14" font-weight="600">Monthly hosting</text>
+            <text x="24" y="48" fill="#6b6760" font-family="Inter, system-ui" font-size="12.5">Due again next month</text>
+            <text x="276" y="40" text-anchor="end" fill="#f15a22" font-family="Inter, system-ui" font-size="18" font-weight="700">$29</text>
           </g>
-
-          <!-- Total bar -->
-          <g transform="translate(72, 232)">
-            <rect x="0" y="0" width="292" height="52" rx="11" fill="var(--ink, #14120e)"/>
-            <text x="18" y="23" fill="#a39e94" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Already charged this year</text>
-            <text x="18" y="41" fill="#f4f0e8" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">$145 and counting…</text>
-            <text x="274" y="34" text-anchor="end" fill="var(--orange, #f15a22)" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="600">+$29</text>
+          <g transform="translate(80, 236)">
+            <rect width="300" height="54" rx="11" fill="#14120e"/>
+            <text x="20" y="24" fill="#a39e94" font-family="Inter, system-ui" font-size="12" font-weight="500">Already paid this year</text>
+            <text x="20" y="43" fill="#f4f0e8" font-family="Inter, system-ui" font-size="15.5" font-weight="600">$174 and counting…</text>
+            <text x="280" y="35" text-anchor="end" fill="#f15a22" font-family="Inter, system-ui" font-size="14" font-weight="600">+$29</text>
           </g>
-
-          <!-- Continuation -->
-          <text x="200" y="324" text-anchor="middle" fill="var(--soft, #6b6760)" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500" opacity="0.65">and next month…</text>
-          <text x="200" y="344" text-anchor="middle" fill="var(--soft, #6b6760)" font-family="Inter, system-ui, sans-serif" font-size="12.5" opacity="0.38">and the month after…</text>
+          <text x="210" y="328" text-anchor="middle" fill="#6b6760" font-family="Inter, system-ui" font-size="13" font-weight="500" opacity="0.7">and next month…</text>
+          <text x="210" y="348" text-anchor="middle" fill="#6b6760" font-family="Inter, system-ui" font-size="13" opacity="0.4">and the month after…</text>
         </svg>
-      </div>
-    </div>
-
-    <div class="marquee-section">
-      <p class="marquee-title">Brands you trust use GitHub</p>
-      <div class="marquee-track">
-        <div class="marquee-content">
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=accenture.com&sz=64" alt="Accenture"> Accenture</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=adobe.com&sz=64" alt="Adobe"> Adobe</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=aa.com&sz=64" alt="American Airlines"> Am. Airlines</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=amd.com&sz=64" alt="AMD"> AMD</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=asos.com&sz=64" alt="ASOS"> ASOS</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=astrazeneca.com&sz=64" alt="AstraZeneca"> AstraZeneca</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=cathaypacific.com&sz=64" alt="Cathay Pacific"> Cathay Pacific</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=capitalone.com&sz=64" alt="Capital One"> Capital One</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=deutsche-boerse.com&sz=64" alt="Deutsche Börse"> Deutsche Börse</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=duolingo.com&sz=64" alt="Duolingo"> Duolingo</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ebay.com&sz=64" alt="eBay"> eBay</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ey.com&sz=64" alt="EY"> EY</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ford.com&sz=64" alt="Ford"> Ford</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=gm.com&sz=64" alt="GM"> GM</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=64" alt="HubSpot"> HubSpot</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ibm.com&sz=64" alt="IBM"> IBM</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=64" alt="JPMorgan"> JPMorgan</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=jpl.nasa.gov&sz=64" alt="NASA JPL"> NASA JPL</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=mercedes-benz.com&sz=64" alt="Mercedes-Benz"> Mercedes-Benz</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=sap.com&sz=64" alt="SAP"> SAP</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=shopify.com&sz=64" alt="Shopify"> Shopify</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=spotify.com&sz=64" alt="Spotify"> Spotify</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=stripe.com&sz=64" alt="Stripe"> Stripe</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=twilio.com&sz=64" alt="Twilio"> Twilio</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=uber.com&sz=64" alt="Uber"> Uber</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=wellsfargo.com&sz=64" alt="Wells Fargo"> Wells Fargo</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=3m.com&sz=64" alt="3M"> 3M</div>
-        </div>
-
-        <div class="marquee-content">
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=accenture.com&sz=64" alt="Accenture"> Accenture</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=adobe.com&sz=64" alt="Adobe"> Adobe</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=aa.com&sz=64" alt="American Airlines"> Am. Airlines</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=amd.com&sz=64" alt="AMD"> AMD</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=asos.com&sz=64" alt="ASOS"> ASOS</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=astrazeneca.com&sz=64" alt="AstraZeneca"> AstraZeneca</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=cathaypacific.com&sz=64" alt="Cathay Pacific"> Cathay Pacific</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=capitalone.com&sz=64" alt="Capital One"> Capital One</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=deutsche-boerse.com&sz=64" alt="Deutsche Börse"> Deutsche Börse</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=duolingo.com&sz=64" alt="Duolingo"> Duolingo</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ebay.com&sz=64" alt="eBay"> eBay</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ey.com&sz=64" alt="EY"> EY</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ford.com&sz=64" alt="Ford"> Ford</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=gm.com&sz=64" alt="GM"> GM</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=64" alt="HubSpot"> HubSpot</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=ibm.com&sz=64" alt="IBM"> IBM</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=jpmorganchase.com&sz=64" alt="JPMorgan"> JPMorgan</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=jpl.nasa.gov&sz=64" alt="NASA JPL"> NASA JPL</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=mercedes-benz.com&sz=64" alt="Mercedes-Benz"> Mercedes-Benz</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=sap.com&sz=64" alt="SAP"> SAP</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=shopify.com&sz=64" alt="Shopify"> Shopify</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=spotify.com&sz=64" alt="Spotify"> Spotify</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=stripe.com&sz=64" alt="Stripe"> Stripe</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=twilio.com&sz=64" alt="Twilio"> Twilio</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=uber.com&sz=64" alt="Uber"> Uber</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=wellsfargo.com&sz=64" alt="Wells Fargo"> Wells Fargo</div>
-          <div class="logo-item"><img src="https://www.google.com/s2/favicons?domain=3m.com&sz=64" alt="3M"> 3M</div>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== BLOCK 2: AUDIENCE SLIDESHOW (updated) ========== -->
+  <!-- ========== BLOCK 2: AUDIENCE SLIDESHOW ========== -->
   <section class="slideshow-section">
     <div class="slideshow">
       <div class="slides-wrapper">
-
-        <!-- SLIDE 1 -->
         <div class="slide active">
           <div class="slide-visual">
             <div>
@@ -2627,8 +1131,6 @@
             <a href="#" class="btn">See example sites</a>
           </div>
         </div>
-
-        <!-- SLIDE 2 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2647,8 +1149,6 @@
             <a href="#" class="btn">View trade examples</a>
           </div>
         </div>
-
-        <!-- SLIDE 3 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2667,8 +1167,6 @@
             <a href="#" class="btn">Explore retail sites</a>
           </div>
         </div>
-
-        <!-- SLIDE 4 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2687,8 +1185,6 @@
             <a href="#" class="btn">See restaurant examples</a>
           </div>
         </div>
-
-        <!-- SLIDE 5 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2707,8 +1203,6 @@
             <a href="#" class="btn">View creator sites</a>
           </div>
         </div>
-
-        <!-- SLIDE 6 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2727,8 +1221,6 @@
             <a href="#" class="btn">See firm examples</a>
           </div>
         </div>
-
-        <!-- SLIDE 7 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2747,8 +1239,6 @@
             <a href="#" class="btn">View nonprofit sites</a>
           </div>
         </div>
-
-        <!-- SLIDE 8 -->
         <div class="slide">
           <div class="slide-visual">
             <div>
@@ -2767,10 +1257,7 @@
             <a href="#" class="btn">Explore examples</a>
           </div>
         </div>
-
       </div>
-
-      <!-- Navigation -->
       <div class="nav">
         <div class="dots" id="dots">
           <div class="dot active" data-index="0"></div>
@@ -2782,416 +1269,229 @@
           <div class="dot" data-index="6"></div>
           <div class="dot" data-index="7"></div>
         </div>
-
         <div class="arrows">
           <button class="arrow" id="prev" aria-label="Previous slide">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M15 18l-6-6 6-6"/>
-            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
           <button class="arrow" id="next" aria-label="Next slide">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M9 18l6-6-6-6"/>
-            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
           </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== BLOCK 3: FEATURES GRID (with title) ========== -->
-  <section class="features-section">
-    <h2 class="section-title">
-      Simple. Permanent. <em>Yours.</em>
-    </h2>
-
-    <div class="features-container">
-
-      <!-- 1. TOP LEFT – Status -->
-      <div class="card status-card">
-        <div class="status-header">
-          <div class="logo-box">H</div>
-        </div>
-
-        <div class="status-list">
-          <div class="status-row">
-            <span class="version">v1.04</span>
-            <span class="updated">Updated 11.17.26, 09:22</span>
-            <span class="status building">
-              Building
-              <span class="spinner"></span>
-            </span>
-          </div>
-          <div class="status-row">
-            <span class="version">v1.03</span>
-            <span class="updated">Updated 11.17.26, 09:22</span>
-            <span class="status deployed">
-              Live
-              <span class="check">✓</span>
-            </span>
-          </div>
-          <div class="status-row">
-            <span class="version">v1.02</span>
-            <span class="updated">Updated 11.16.26, 14:08</span>
-            <span class="status deployed">
-              Live
-              <span class="check">✓</span>
-            </span>
-          </div>
-          <div class="status-row">
-            <span class="version">v1.01</span>
-            <span class="updated">Updated 11.15.26, 11:40</span>
-            <span class="status deployed">
-              Live
-              <span class="check">✓</span>
-            </span>
-          </div>
-        </div>
-
-        <div class="workflow-note">
-          <h3>Built until it works for you</h3>
-          <p>We don’t stop at “good enough.” HostCut keeps refining your site until you’re happy with how it looks and how it works.</p>
+  <!-- ========== BLOCK 3 ========== -->
+  <section class="hc3-section">
+    <div class="hc3-inner">
+      <h2 class="hc3-title">Videos load quickly on your website</h2>
+      <div class="hc3-video-wrap">
+        <div class="hc3-video">
+          <video controls playsinline poster="">
+            <source src="LINK" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
         </div>
       </div>
-
-      <!-- 2. TOP RIGHT – Orange -->
-      <div class="orange-panel">
-        <div class="icon">
-          <svg viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="10"/>
-            <path d="M2 12h20"/>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-          </svg>
-        </div>
-        <h2>One permanent site.<br><em>Zero</em> monthly fees.</h2>
-        <p>Whether you’re a coach, plumber, café, or creator — HostCut gives you a professional website that you own outright. No subscriptions. No lock-in.</p>
-        <a href="permanent-site.html" class="learn-more learn-more-light">Learn more →</a>
-      </div>
-
-      <!-- 3. BOTTOM LEFT – Secure -->
-      <div class="card secure-card">
-        <div class="icon">
-          <svg viewBox="0 0 24 24">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          </svg>
-        </div>
-        <h3>Secure by default</h3>
-        <p>HTTPS, modern hosting, and reliable uptime are included from day one. Your site is protected without any extra setup or monthly security add-ons.</p>
-        <a href="secure-by-default.html" class="learn-more">Learn more →</a>
-      </div>
-
-      <!-- 4. BOTTOM RIGHT – Combined -->
-      <div class="card combined-card">
-        <div class="path-section">
-          <h3>Fast path to a real website</h3>
-          <p>No learning a new platform. No monthly builder fees. Get a polished, professional site that looks intentional — then stop paying for it every month.</p>
-        </div>
-
-        <div class="launch-section">
-          <div class="launch-header">Preparing your site…</div>
-
-          <div class="agent-list">
-            <div class="agent-item">
-              <span class="dot"></span>
-              <span class="tag">content</span>
-              <span class="arrow">→</span>
-              <span>Writing about section</span>
-              <span class="meta">• ready</span>
-            </div>
-            <div class="agent-item">
-              <span class="dot"></span>
-              <span class="tag">services</span>
-              <span class="arrow">→</span>
-              <span>Structuring offerings</span>
-              <span class="meta">• ready</span>
-            </div>
-            <div class="agent-item">
-              <span class="dot"></span>
-              <span class="tag">contact</span>
-              <span class="arrow">→</span>
-              <span>Adding form + phone</span>
-              <span class="meta">• ready</span>
-            </div>
+      <div class="hc3-explore">
+        <div class="hc3-item">
+          <div class="hc3-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
           </div>
-
-          <div class="loading-line">
-            <span class="dots"><span></span><span></span><span></span></span>
-            Finalizing layout…
+          <h3 class="hc3-item-title">One permanent site</h3>
+          <p class="hc3-item-text">Zero monthly fees. You own it outright — no subscriptions, no lock-in.</p>
+          <a href="LINK" class="hc3-link">See how it works →</a>
+        </div>
+        <div class="hc3-item">
+          <div class="hc3-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
           </div>
-
-          <div class="terminal">
-            <div class="prompt">
-              <span>></span>
-              <span class="cursor"></span>
-            </div>
-            <button class="enter">Launch ↵</button>
-          </div>
+          <h3 class="hc3-item-title">Secure by default</h3>
+          <p class="hc3-item-text">HTTPS, modern hosting, and reliable uptime included from day one.</p>
+          <a href="LINK" class="hc3-link">Learn more →</a>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ========== THE CUT (moved between Block 3 and 4) ========== -->
+  <!-- ========== BLOCK 5: EASY PORTING ========== -->
+  <section class="hc5-section">
+    <div class="hc5-bg" aria-hidden="true"></div>
+    <div class="hc5-inner">
+      <div class="hc5-content">
+        <p class="hc5-eyebrow">No more monthly platform fees</p>
+        <h2 class="hc5-title">
+          Moving your site<br>
+          is easier than<br>
+          <em>you think</em>
+        </h2>
+        <p class="hc5-lead">
+          Coming from Squarespace, Wix, or WordPress? We move everything for you — 
+          content, structure, and rankings. Proper redirects are set up. 
+          The new version is almost always faster.
+        </p>
+        <p class="hc5-strong">
+          You keep what you’ve built.<br>
+          You just stop paying every month.
+        </p>
+      </div>
+      <div class="hc5-card">
+        <div class="hc5-card-item">
+          <span class="hc5-num">01</span>
+          <div>
+            <strong>Content kept</strong>
+            <p>Your pages, copy, and structure come with you.</p>
+          </div>
+        </div>
+        <div class="hc5-card-item">
+          <span class="hc5-num">02</span>
+          <div>
+            <strong>Redirects handled</strong>
+            <p>Old links and Google rankings stay intact.</p>
+          </div>
+        </div>
+        <div class="hc5-card-item">
+          <span class="hc5-num">03</span>
+          <div>
+            <strong>Faster by default</strong>
+            <p>Cleaner code on a real edge network.</p>
+          </div>
+        </div>
+        <div class="hc5-card-item hc5-card-highlight">
+          <span class="hc5-num">04</span>
+          <div>
+            <strong>No more bills</strong>
+            <p>One move. Then you’re free.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOCK 4: THE CUT ========== -->
   <section class="bleed bleed-side">
     <img class="bleed-photo" src="https://images.pexels.com/photos/40688232/pexels-photo-40688232.jpeg" alt="A molten orange ribbon of light cutting through dark glass fibers" width="1792" height="1008" />
     <div class="bleed-copy">
       <p class="eyebrow">The cut</p>
       <h2 class="display-lg" style="margin-top:1rem">
         Same edge network.<br />
-        <span class="italic" style="color: #ffffff;">None of the rent.</span>
+        <span class="italic">None of the rent.</span>
       </h2>
-      <p style="margin-top:1.25rem;max-width:36rem;font-size:1.125rem">
+      <p style="margin-top:1.4rem;max-width:36rem;font-size:1.25rem;line-height:1.5">
         Your site is files, served from Cloudflare’s network. Not a shared server with a subscription attached.
       </p>
     </div>
   </section>
 
-  <!-- ========== BLOCK 5: SEARCH PRESENCE ========== -->
-  <section class="google-section">
-    <div class="google-inner">
-      <div class="google-copy">
-        <h2 class="google-title">
-          Keep everything you’ve earned on
-          <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span>
+  <!-- ========== BLOCK 6: UPDATES & CARE ========== -->
+  <section class="hc6-section">
+    <div class="hc6-inner">
+      <div class="hc6-columns">
+        <div class="hc6-col hc6-col-main">
+          <h2 class="hc6-title">
+            Update, expand, and refine every part of your website
+          </h2>
+          <p class="hc6-body">
+            Content edits, new pages, layout changes, full redesigns, 
+            form fixes, performance upgrades, and ongoing care — 
+            all handled for you.
+          </p>
+        </div>
+        <div class="hc6-col hc6-col-side">
+          <div class="hc6-side-inner">
+            <div class="hc6-side-icon">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M6 18h36" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="14" cy="14" r="1.5" fill="currentColor"/>
+                <circle cx="20" cy="14" r="1.5" fill="currentColor"/>
+                <path d="M16 28h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M16 33h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="hc6-side-text">
+              Already made the move?<br>
+              Need something updated?
+            </p>
+            <a href="LINK" class="hc6-link">
+              Request updates
+              <svg width="16" height="16" viewBox="0 0 12 12" fill="none">
+                <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hc6-marquee">
+      <div class="hc6-track">
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Update text</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Swap photos</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Change phone numbers</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>New pages</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Layout tweaks</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18"/><path d="M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>Full redesign</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>Form & contact fixes</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>Performance upgrades</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Ongoing care</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security updates</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Regular backups</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Priority support</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>Keep domain</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Full ownership</div>
+        <!-- Duplicate -->
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Update text</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Swap photos</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Change phone numbers</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>New pages</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Layout tweaks</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18"/><path d="M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>Full redesign</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>Form & contact fixes</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>Performance upgrades</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Ongoing care</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security updates</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Regular backups</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Priority support</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>Keep domain</div>
+        <div class="hc6-item"><svg class="hc6-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Full ownership</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOCK 7: FINAL CTA ========== -->
+  <section class="hc7-section">
+    <div class="hc7-inner">
+      <div class="hc7-content">
+        <p class="hc7-eyebrow">Get started</p>
+        <h2 class="hc7-title">
+          Ready for a site<br>
+          you actually own?
         </h2>
-        <p class="statement">
-          <span class="accent">Moving the site</span> does not mean disappearing from search. Your existing content is kept, proper redirects are set up, and the new version is almost always faster — something Google actually rewards. The rankings and presence you’ve already built stay intact. <span class="accent">Nothing gets thrown away.</span>
+        <p class="hc7-text">
+          One permanent website. Same edge network the big brands use. 
+          No subscription hanging over it.
         </p>
       </div>
-
-      <div class="google-points">
-        <div class="google-point">
-          <div class="gp-icon">
-            <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          </div>
-          <div class="gp-body">
-            <span class="gp-label">Redirects mapped</span>
-            <span class="gp-text">301 redirects so old links and bookmarks keep working after the move.</span>
-          </div>
-        </div>
-        <div class="google-point">
-          <div class="gp-icon">
-            <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <div class="gp-body">
-            <span class="gp-label">Faster by default</span>
-            <span class="gp-text">Lean pages on an edge network — the kind of speed search engines reward.</span>
-          </div>
-        </div>
-        <div class="google-point">
-          <div class="gp-icon">
-            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-          </div>
-          <div class="gp-body">
-            <span class="gp-label">Content carried over</span>
-            <span class="gp-text">Your copy, structure, and key pages come with you — nothing is thrown away.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== BLOCK 4: WEBSITE UPDATES & SUPPORT (replaced) ========== -->
-  <section class="updates-bento-section">
-    <h2 class="section-title">
-      Update, expand, and refine<br>
-      every part of your <em>website</em>
-    </h2>
-
-    <div class="bento">
-
-      <!-- Row 1: large | small -->
-      <div class="row row-1">
-        <!-- 1. Content edits (large) -->
-        <div class="bento-card card-1">
-          <div>
-            <h3>Content edits</h3>
-            <p>Update text, swap photos, change phone numbers, adjust service descriptions — quick, low-cost changes when something needs refreshing.</p>
-          </div>
-          <div class="meta">
-            <div class="meta-item">
-              <strong>Same day</strong>
-              typical turnaround
-            </div>
-            <div class="meta-item">
-              <strong>Low cost</strong>
-              simple updates
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. New pages (small) -->
-        <div class="bento-card card-2">
-          <div>
-            <h3>New pages</h3>
-            <p>Add a services page, about page, gallery, or anything else you need. We keep the design consistent with the rest of your site.</p>
-          </div>
-          <div class="tag">Design matched</div>
-        </div>
-      </div>
-
-      <!-- Row 2: small | large -->
-      <div class="row row-2">
-        <!-- 3. Layout tweaks (small) -->
-        <div class="bento-card card-3">
-          <div>
-            <h3>Layout tweaks</h3>
-            <p>Move sections around, improve mobile spacing, or adjust the order of content so the site works better for your customers.</p>
-          </div>
-          <div class="version">UX</div>
-        </div>
-
-        <!-- 4. Full overhaul (large) -->
-        <div class="bento-card card-4">
-          <div>
-            <h3>Full overhaul</h3>
-            <p>Ready for a complete redesign or major restructuring? We can rebuild the whole thing while keeping your domain and ownership intact.</p>
-          </div>
-          <div class="locations">
-            <span class="location">Redesign</span>
-            <span class="location">Restructure</span>
-            <span class="location">Keep domain</span>
-            <span class="location">Full ownership</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bottom row -->
-      <div class="bottom-row">
-
-        <!-- 5. Form & contact fixes -->
-        <div class="bento-card card-5">
-          <div>
-            <h3>Form & contact fixes</h3>
-            <p>Update where leads go, change the form fields, or make sure submissions still land in the right inbox.</p>
-          </div>
-          <ul class="list">
-            <li>Reroute notifications</li>
-            <li>Add or remove fields</li>
-            <li>Fix broken submissions</li>
-          </ul>
-        </div>
-
-        <!-- 6. Performance upgrades -->
-        <div class="bento-card card-6">
-          <div>
-            <h3>Performance upgrades</h3>
-            <p>Speed up load times, optimize images, and improve Core Web Vitals so visitors stay longer and search engines rank you higher.</p>
-          </div>
-          <ul class="list">
-            <li>Image compression</li>
-            <li>Code cleanup</li>
-            <li>Caching & CDN setup</li>
-          </ul>
-        </div>
-
-        <!-- 7. Ongoing care -->
-        <div class="bento-card card-7">
-          <div>
-            <h3>Ongoing care</h3>
-            <p>Monthly check-ups, security patches, backups, and small tweaks so your site stays healthy without you having to think about it.</p>
-          </div>
-          <ul class="list">
-            <li>Security updates</li>
-            <li>Regular backups</li>
-            <li>Priority support</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== BLOCK 7: REQUEST UPDATES ========== -->
-  <section class="request-section">
-    <div class="request-inner">
-      <h2 class="headline">
-        Already made the move?<br>
-        Need something updated?
-      </h2>
-
-      <p class="subtext">
-        Content changes, new pages, layout tweaks, or a full redesign — tell us what you need and we’ll handle it. No platform login required on your end.
-      </p>
-
-      <div class="request-options">
-        <span class="request-option">Text &amp; photos</span>
-        <span class="request-option">New pages</span>
-        <span class="request-option">Forms &amp; contact</span>
-        <span class="request-option">Full redesign</span>
-      </div>
-
-      <a href="#" class="updates-btn">
-        Request updates
-        <span aria-hidden="true">→</span>
-      </a>
-
-      <p class="note">Usually replied within one business day.</p>
-    </div>
-  </section>
-
-  <!-- ========== BLOCK 8: SIMPLE PROCESS ========== -->
-  <section class="process-section">
-    <div class="process-inner">
-      <div class="process-header">
-        <p class="process-eyebrow">How it works</p>
-        <h2 class="process-title">From conversation to live site</h2>
-        <p class="process-lead">
-          No drag-and-drop builders. No learning curve. You talk, we build, you approve — then you own it.
-        </p>
-      </div>
-
-      <div class="process-steps">
-        <div class="process-step">
-          <div class="process-num">01</div>
-          <h3>Tell us about you</h3>
-          <p>Share your business, audience, and what the site needs to do. A short call or a few notes is enough.</p>
-        </div>
-        <div class="process-step">
-          <div class="process-num">02</div>
-          <h3>We design &amp; build</h3>
-          <p>Clean layout, clear copy structure, and a site that fits your trade or practice — not a generic template.</p>
-        </div>
-        <div class="process-step">
-          <div class="process-num">03</div>
-          <h3>You review</h3>
-          <p>We refine until it feels right. Text, photos, contact paths — adjusted until you’re happy to go live.</p>
-        </div>
-        <div class="process-step">
-          <div class="process-num">04</div>
-          <h3>Live &amp; yours</h3>
-          <p>Published on Cloudflare’s network. Files you own. No monthly platform fee attached to the hosting.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== BLOCK 9: FINAL CTA ========== -->
-  <section class="final-cta-section">
-    <div class="final-cta">
-      <div class="final-cta-copy">
-        <p class="final-cta-eyebrow">Get started</p>
-        <h2>Ready for a site you actually own?</h2>
-        <p>
-          One permanent website. Same edge network the big brands use. No subscription hanging over it.
-        </p>
-      </div>
-      <div class="final-cta-actions">
-        <a href="#" class="final-cta-btn primary">
+      <div class="hc7-actions">
+        <a href="LINK" class="hc7-btn hc7-btn-primary">
           Start a project
-          <svg width="13" height="13" viewBox="0 0 12 12" fill="none">
+          <svg width="15" height="15" viewBox="0 0 12 12" fill="none">
             <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </a>
-        <a href="#" class="final-cta-btn secondary">Request updates</a>
+        <a href="LINK" class="hc7-btn hc7-btn-secondary">Request updates</a>
       </div>
     </div>
   </section>
 
   <script>
-
-    // Slideshow (Block 2)
+    // Slideshow
     (function () {
       const slides = document.querySelectorAll('.slide');
       const dots = document.querySelectorAll('.dot');
@@ -3203,31 +1503,16 @@
       function goToSlide(index) {
         slides[current].classList.remove('active');
         dots[current].classList.remove('active');
-
         current = (index + slides.length) % slides.length;
-
         slides[current].classList.add('active');
         dots[current].classList.add('active');
       }
 
-      function next() {
-        goToSlide(current + 1);
-      }
+      function next() { goToSlide(current + 1); }
+      function prev() { goToSlide(current - 1); }
 
-      function prev() {
-        goToSlide(current - 1);
-      }
-
-      nextBtn.addEventListener('click', () => {
-        next();
-        resetAutoplay();
-      });
-
-      prevBtn.addEventListener('click', () => {
-        prev();
-        resetAutoplay();
-      });
-
+      nextBtn.addEventListener('click', () => { next(); resetAutoplay(); });
+      prevBtn.addEventListener('click', () => { prev(); resetAutoplay(); });
       dots.forEach(dot => {
         dot.addEventListener('click', () => {
           goToSlide(parseInt(dot.dataset.index));
@@ -3235,19 +1520,38 @@
         });
       });
 
-      function startAutoplay() {
-        autoplay = setInterval(next, 6000);
-      }
-
-      function resetAutoplay() {
-        clearInterval(autoplay);
-        startAutoplay();
-      }
-
+      function startAutoplay() { autoplay = setInterval(next, 6000); }
+      function resetAutoplay() { clearInterval(autoplay); startAutoplay(); }
       startAutoplay();
     })();
 
-    </script>
+    // Parallax
+    (function () {
+      const bg = document.querySelector('.hc5-bg');
+      if (!bg) return;
+      let ticking = false;
 
+      function updateParallax() {
+        const section = bg.parentElement;
+        const rect = section.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+        if (rect.bottom > 0 && rect.top < windowHeight) {
+          const progress = (windowHeight - rect.top) / (windowHeight + rect.height);
+          const offset = (progress - 0.5) * 80;
+          bg.style.transform = `translate3d(0, ${offset}px, 0)`;
+        }
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(updateParallax);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      updateParallax();
+    })();
+  </script>
 </body>
 </html>
